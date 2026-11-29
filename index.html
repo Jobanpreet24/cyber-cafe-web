@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Joban Cyber Cafe — Online Services & Print Center</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">Joban <span>Cyber Cafe</span></a>
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#checklists">Document Checklists</a>
+        <a href="#contact">Contact & Timings</a>
+        <button type="button" id="openAdminBtn" class="nav-admin-btn">Admin</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <span class="badge">Fast • Reliable • Digital Seva & Print Studio</span>
+      <h1>All Online Applications, Printing & Digital Services Under One Roof</h1>
+      <p>
+        From government portal forms and PVC card printing to custom graphic design and ticket bookings—get quick, accurate service without the hassle.
+      </p>
+      <div class="hero-buttons">
+        <a href="https://wa.me/918968339717?text=Hello!%20I%20want%20to%20inquire%20about%20a%20service." target="_blank" rel="noopener" class="btn btn-whatsapp">
+          Chat on WhatsApp
+        </a>
+        <a href="tel:+918968339717" class="btn btn-call">
+          Call Now: +91 89683 39717
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Our Core Services</h2>
+        <p>Click "Order / Inquire" on any service to send your request directly on WhatsApp.</p>
+      </div>
+
+      <div id="servicesGrid" class="services-grid">
+        <article class="service-card">
+          <div class="card-icon">🌐</div>
+          <h3>Online Govt & Exam Forms</h3>
+          <p>Accurate form filling for eSewa Punjab, Parivahan, Aadhaar updates, PAN cards, scholarships, and job applications.</p>
+          <button type="button" class="btn-card-order" data-service="Online Govt & Exam Forms">Order / Inquire</button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">🖨️</div>
+          <h3>Color & B/W Printing</h3>
+          <p>High-resolution pigment ink printing, bulk photocopying, document scanning, and lamination on multiple paper sizes.</p>
+          <button type="button" class="btn-card-order" data-service="Color & B/W Printing">Order / Inquire</button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">🪪</div>
+          <h3>PVC Card Printing</h3>
+          <p>Durable, waterproof PVC smart cards printed cleanly for ID cards, passes, and official records.</p>
+          <button type="button" class="btn-card-order" data-service="PVC Card Printing">Order / Inquire</button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">🎨</div>
+          <h3>Custom Graphic & Print Design</h3>
+          <p>Eye-catching posters, visiting cards, wedding invitations, banners, stickers, and social media thumbnails.</p>
+          <button type="button" class="btn-card-order" data-service="Custom Graphic & Print Design">Order / Inquire</button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">🚆</div>
+          <h3>Train & Travel Bookings</h3>
+          <p>Authorized IRCTC railway ticket bookings, PNR status checks, and travel itinerary printouts.</p>
+          <button type="button" class="btn-card-order" data-service="Train & Travel Bookings">Order / Inquire</button>
+        </article>
+
+        <article class="service-card">
+          <div class="card-icon">📄</div>
+          <h3>Resume & Typing Work</h3>
+          <p>Professional biodata, college project formatting, affidavits/applications typing in English and Punjabi.</p>
+          <button type="button" class="btn-card-order" data-service="Resume & Typing Work">Order / Inquire</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Document Checklists Section -->
+  <section id="checklists" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Document Checklists</h2>
+        <p>Carry these essential documents before visiting to save time and avoid repeat trips.</p>
+      </div>
+
+      <div class="checklist-grid">
+        <div class="checklist-card">
+          <h3>New PAN Card / Correction</h3>
+          <ul>
+            <li>Aadhaar Card (linked with active mobile number)</li>
+            <li>2 Recent Passport-Size Color Photographs</li>
+            <li>Signature on plain white paper</li>
+            <li>Existing PAN copy (for corrections only)</li>
+          </ul>
+        </div>
+
+        <div class="checklist-card">
+          <h3>Learner / Driving Licence</h3>
+          <ul>
+            <li>Aadhaar Card (with date of birth & address)</li>
+            <li>Class 10th Certificate / Birth Proof</li>
+            <li>Blood Group Report</li>
+            <li>Active Mobile Number for OTP verification</li>
+          </ul>
+        </div>
+
+        <div class="checklist-card">
+          <h3>Income / Residence Certificate</h3>
+          <ul>
+            <li>Aadhaar Card & Voter ID / Ration Card</li>
+            <li>Self-Declaration Form</li>
+            <li>Patwari / Sarpanch / MC verification report</li>
+            <li>Passport-size photograph & mobile number</li>
+          </ul>
+        </div>
+
+        <div class="checklist-card">
+          <h3>College / Job Exam Forms</h3>
+          <ul>
+            <li>Class 10th & 12th Marksheets (PDF/Original)</li>
+            <li>Category / Domicile Certificate (if applicable)</li>
+            <li>Scanned Photo & Signature (latest)</li>
+            <li>Active Email ID & Mobile Number</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Location Section -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-info">
+          <h2>Visit or Message Us</h2>
+          <p>Send your documents on WhatsApp for advance printing so your order is ready when you arrive.</p>
+          <ul class="info-list">
+            <li><strong>Address:</strong> Village Hamayunpur Tasimbli, PO Tasimbli, Lalru, Mohali (Punjab) - 140501</li>
+            <li><strong>Timings:</strong> Monday – Saturday: 9:00 AM – 8:00 PM | Sunday: 10:00 AM – 5:00 PM</li>
+            <li><strong>Phone / WhatsApp:</strong> +91 89683 39717</li>
+          </ul>
+        </div>
+
+        <div class="contact-actions">
+          <button type="button" id="openOrderModalBtn" class="btn btn-whatsapp btn-full">
+            Place Service Order / Inquiry
+          </button>
+          <a href="tel:+918968339717" class="btn btn-call btn-full">
+            Call Shop Directly
+          </a>
+          <a href="https://maps.google.com/?q=Hamayunpur+Tasimbli+Lalru+Punjab" target="_blank" rel="noopener" class="btn btn-outline btn-full">
+            Open in Google Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Order Modal -->
+  <div id="orderModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3>Send Service Order</h3>
+        <button type="button" class="modal-close" data-close="orderModal">&times;</button>
+      </div>
+      <form id="orderForm" class="modal-form">
+        <label>
+          Your Name *
+          <input type="text" id="custName" required placeholder="Enter your name" />
+        </label>
+        <label>
+          Phone / WhatsApp Number *
+          <input type="tel" id="custPhone" required placeholder="10-digit mobile number" />
+        </label>
+        <label>
+          Select Service *
+          <select id="custService"></select>
+        </label>
+        <label>
+          Order Details / Notes
+          <textarea id="custNotes" rows="3" placeholder="e.g., 20 B/W copies, urgent PAN correction, visiting at 4 PM..."></textarea>
+        </label>
+        <button type="submit" class="btn btn-whatsapp btn-full">Send Order on WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Admin Login & Service Manager Modal -->
+  <div id="adminModal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card modal-wide">
+      <div class="modal-header">
+        <h3>Cafe Admin Panel</h3>
+        <button type="button" class="modal-close" data-close="adminModal">&times;</button>
+      </div>
+
+      <!-- Step 1: Login -->
+      <div id="adminLoginBox" class="modal-form">
+        <p class="modal-hint">Enter your admin passcode to add or manage custom services on this browser.</p>
+        <label>
+          Admin Passcode
+          <input type="password" id="adminPassInput" placeholder="Enter passcode" />
+        </label>
+        <p id="adminLoginError" class="error-text"></p>
+        <button type="button" id="adminLoginSubmit" class="btn btn-call btn-full">Login</button>
+      </div>
+
+      <!-- Step 2: Manage Services -->
+      <div id="adminDashboardBox" class="hidden">
+        <form id="addServiceForm" class="modal-form">
+          <h4>Add New Service</h4>
+          <div class="form-row-2">
+            <label>
+              Icon (Emoji)
+              <input type="text" id="newServiceIcon" value="✨" maxlength="4" />
+            </label>
+            <label>
+              Service Title *
+              <input type="text" id="newServiceTitle" required placeholder="e.g., Passport / Visa Photo" />
+            </label>
+          </div>
+          <label>
+            Description *
+            <textarea id="newServiceDesc" rows="2" required placeholder="Short description of the service..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-call btn-full">+ Add Service to Website</button>
+        </form>
+
+        <div class="admin-list-wrap">
+          <h4>Custom Services Added (Saved in Browser)</h4>
+          <ul id="customServiceList" class="admin-service-list"></ul>
+        </div>
+
+        <div class="admin-footer-actions">
+          <button type="button" id="adminLogoutBtn" class="btn btn-outline">Lock Panel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Joban Cyber Cafe. All rights reserved. Hosted on GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = "918968339717";
+      const ADMIN_PASSCODE = "admin123"; // Change this to your preferred passcode
+      const STORAGE_KEY = "joban_cafe_custom_services_v1";
+
+      const servicesGrid = document.getElementById("servicesGrid");
+      const custServiceSelect = document.getElementById("custService");
+      const orderModal = document.getElementById("orderModal");
+      const adminModal = document.getElementById("adminModal");
+      const orderForm = document.getElementById("orderForm");
+
+      function getCustomServices() {
+        try {
+          return JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+        } catch {
+          return [];
+        }
+      }
+
+      function saveCustomServices(list) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      }
+
+      function escapeHtml(str) {
+        const div = document.createElement("div");
+        div.textContent = str;
+        return div.innerHTML;
+      }
+
+      function renderCustomServicesAndDropdown() {
+        // Remove previously rendered custom cards
+        document.querySelectorAll(".service-card[data-custom='true']").forEach((el) => el.remove());
+
+        const customList = getCustomServices();
+        customList.forEach((item, idx) => {
+          const article = document.createElement("article");
+          article.className = "service-card";
+          article.setAttribute("data-custom", "true");
+          article.innerHTML =
+            `<div class="card-icon">${escapeHtml(item.icon || "✨")}</div>` +
+            `<h3>${escapeHtml(item.title)}</h3>` +
+            `<p>${escapeHtml(item.desc)}</p>` +
+            `<button type="button" class="btn-card-order" data-service="${escapeHtml(item.title)}">Order / Inquire</button>`;
+          servicesGrid.appendChild(article);
+        });
+
+        // Populate service dropdown for order modal
+        const allTitles = Array.from(servicesGrid.querySelectorAll(".service-card h3")).map((h) => h.textContent.trim());
+        custServiceSelect.innerHTML = allTitles
+          .map((t) => `<option value="${escapeHtml(t)}">${escapeHtml(t)}</option>`)
+          .join("");
+
+        // Render admin list
+        const adminListEl = document.getElementById("customServiceList");
+        if (!customList.length) {
+          adminListEl.innerHTML = `<li class="muted-item">No custom services added yet.</li>`;
+        } else {
+          adminListEl.innerHTML = customList
+            .map(
+              (item, index) =>
+                `<li><span>${escapeHtml(item.icon || "✨")} <strong>${escapeHtml(item.title)}</strong></span>` +
+                `<button type="button" class="btn-delete-item" data-index="${index}">Remove</button></li>`
+            )
+            .join("");
+        }
+      }
+
+      function openModal(modalEl) {
+        modalEl.classList.add("open");
+        modalEl.setAttribute("aria-hidden", "false");
+      }
+
+      function closeModal(modalEl) {
+        modalEl.classList.remove("open");
+        modalEl.setAttribute("aria-hidden", "true");
+      }
+
+      // Close modal buttons & backdrop click
+      document.querySelectorAll("[data-close]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const targetId = btn.getAttribute("data-close");
+          closeModal(document.getElementById(targetId));
+        });
+      });
+
+      [orderModal, adminModal].forEach((m) => {
+        m.addEventListener("click", (e) => {
+          if (e.target === m) closeModal(m);
+        });
+      });
+
+      // Open order modal from any service card or contact button
+      document.addEventListener("click", (e) => {
+        const orderBtn = e.target.closest(".btn-card-order");
+        if (orderBtn) {
+          const serviceName = orderBtn.getAttribute("data-service");
+          if (serviceName) custServiceSelect.value = serviceName;
+          openModal(orderModal);
+        }
+      });
+
+      document.getElementById("openOrderModalBtn").addEventListener("click", () => {
+        openModal(orderModal);
+      });
+
+      // Submit order -> opens WhatsApp with pre-filled message
+      orderForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("custName").value.trim();
+        const phone = document.getElementById("custPhone").value.trim();
+        const service = custServiceSelect.value;
+        const notes = document.getElementById("custNotes").value.trim();
+
+        const message =
+          `*New Cyber Cafe Order / Inquiry*\n` +
+          `Name: ${name}\n` +
+          `Phone: ${phone}\n` +
+          `Service: ${service}\n` +
+          `Details: ${notes || "None"}`;
+
+        const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+        window.open(url, "_blank", "noopener");
+        closeModal(orderModal);
+        orderForm.reset();
+      });
+
+      // Admin login & service management
+      const adminLoginBox = document.getElementById("adminLoginBox");
+      const adminDashboardBox = document.getElementById("adminDashboardBox");
+      const adminPassInput = document.getElementById("adminPassInput");
+      const adminLoginError = document.getElementById("adminLoginError");
+
+      document.getElementById("openAdminBtn").addEventListener("click", () => {
+        adminLoginError.textContent = "";
+        adminPassInput.value = "";
+        adminLoginBox.classList.remove("hidden");
+        adminDashboardBox.classList.add("hidden");
+        openModal(adminModal);
+      });
+
+      document.getElementById("adminLoginSubmit").addEventListener("click", () => {
+        if (adminPassInput.value === ADMIN_PASSCODE) {
+          adminLoginBox.classList.add("hidden");
+          adminDashboardBox.classList.remove("hidden");
+          adminLoginError.textContent = "";
+        } else {
+          adminLoginError.textContent = "Incorrect passcode.";
+        }
+      });
+
+      document.getElementById("adminLogoutBtn").addEventListener("click", () => {
+        adminDashboardBox.classList.add("hidden");
+        adminLoginBox.classList.remove("hidden");
+        adminPassInput.value = "";
+      });
+
+      document.getElementById("addServiceForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const icon = document.getElementById("newServiceIcon").value.trim() || "✨";
+        const title = document.getElementById("newServiceTitle").value.trim();
+        const desc = document.getElementById("newServiceDesc").value.trim();
+        if (!title || !desc) return;
+
+        const list = getCustomServices();
+        list.push({ icon, title, desc });
+        saveCustomServices(list);
+        renderCustomServicesAndDropdown();
+        e.target.reset();
+        document.getElementById("newServiceIcon").value = "✨";
+      });
+
+      document.getElementById("customServiceList").addEventListener("click", (e) => {
+        const delBtn = e.target.closest(".btn-delete-item");
+        if (!delBtn) return;
+        const idx = Number(delBtn.getAttribute("data-index"));
+        const list = getCustomServices();
+        list.splice(idx, 1);
+        saveCustomServices(list);
+        renderCustomServicesAndDropdown();
+      });
+
+      renderCustomServicesAndDropdown();
+    })();
+  </script>
+</body>
+</html>
